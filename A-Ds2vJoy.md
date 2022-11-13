@@ -1,5 +1,3 @@
-Welcome to the Ds2vJoy wiki!
-
 # Ds2vJoy
 DualShock™ and DualSense™, DirectInput or XInput to DirectOutput or XOutput for Windows 64 bits
 
