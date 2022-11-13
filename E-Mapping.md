@@ -1,3 +1,5 @@
+![Mapping](https://github.com/00fox/Ds2vJoy/tree/master/Doc/3_Ds2vJoy_Mapping.png)
+
 Each line correspond to a different mapping
 
 Mappings are treated in order,
@@ -19,6 +21,8 @@ There is a dual view mode, where you can clone a tab
 - Otherwise, automatically hidden, outside extended mode, if you change tabs
 - You get it back if you change again for Mapping Tab, until you manually close it
 
+![Mapping](https://github.com/00fox/Ds2vJoy/tree/master/Doc/4_Ds2vJoy_Mapping_Tools.png)
+
 Order, add, delete, copy or edit (double click or right click menu) your mappings easily
 Or Move them to another tab (0-8, 0 is the first, always seen as 'Always')
 - Two different views exist
@@ -31,6 +35,8 @@ Or Move them to another tab (0-8, 0 is the first, always seen as 'Always')
 - when copy only one, it is added just after the source of the copy, if multiple ones are processed, they are all added at the end of the Tab
 - Add, move a sepator, for clarity or organization, at the end or specified location
   - Cant't be edited, and does not interfere with the operation
+
+![Mapping](https://github.com/00fox/Ds2vJoy/tree/master/Doc/5_Ds2vJoy_Mapping_List.png.png)
 
 Source Button:
 - First column is the principal source (see it particular function at the start of Mapping editing, and or/xor conditions)
