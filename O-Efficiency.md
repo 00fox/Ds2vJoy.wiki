@@ -1,3 +1,5 @@
+![Efficiency](https://github.com/00fox/Ds2vJoy/tree/master/Doc/20_Ds2vJoy_Efficiency.png)
+
 - Two digits in the lower right corner of mapping editing are the mouse coordinates, to make it easier to enter special mouse actions
   - click on the left number to start capture, the color changes for 3s, and after 3s it come back to its normal state with the mouse point you were at captured
   - click on the right number, while you already selected an element of the grid, insert the coordinates into this column (x,y or w,h or nw,nh)
