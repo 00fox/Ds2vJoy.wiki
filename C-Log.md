@@ -1,3 +1,5 @@
+![Log](https://github.com/00fox/Ds2vJoy/tree/master/Doc/1_Ds2vJoy_Log.png)
+
 Satus is separated in 4 colums which are:
 - Battery
   - USB usb or BT bluetooth or Active with unsuported DirectInput mode
