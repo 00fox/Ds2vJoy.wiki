@@ -1,3 +1,5 @@
+![Mapping Editing](https://github.com/00fox/Ds2vJoy/tree/master/Doc/6_Ds2vJoy_Mapping_Editing.png)
+
 - First row is source
   - First source is the one used to calculate destination value, except if or/xor is in use (see below), then it adapt
   - A popup reminds you if the first source is not filled in, because we need it to calculate the destination value
@@ -146,6 +148,8 @@ Table of Transitivity:
 * in any case, you cannot launch the mapping of a mode when another mode is active, if it was not activated before this change of mode
   - except conduct, especially useful to, for example: FULL>Led2 (placed under a tab switched to mode 2) to indicate mode 2 is well activating
 * IF RELEASED GOTO, IF PUSHED GOTO and RETURN_TO time actions, are not concerned by transitivity
+
+![Mapping Help](https://github.com/00fox/Ds2vJoy/tree/master/Doc/7_Ds2vJoy_Mapping_Help.png)
 
 You can find this help directly in Ds2vJoy by pressing help below grid entries or in tooltips
 
