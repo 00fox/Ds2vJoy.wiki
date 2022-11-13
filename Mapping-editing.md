@@ -147,8 +147,4 @@ Table of Transitivity:
   - except conduct, especially useful to, for example: FULL>Led2 (placed under a tab switched to mode 2) to indicate mode 2 is well activating
 * IF RELEASED GOTO, IF PUSHED GOTO and RETURN_TO time actions, are not concerned by transitivity
 
-![Mapping Help](Doc/7_Ds2vJoy_Mapping_Help.png)
-
 You can find this help directly in Ds2vJoy by pressing help below grid entries or in tooltips
-
-At the left of destinations, you'll find destination actions type choice:
