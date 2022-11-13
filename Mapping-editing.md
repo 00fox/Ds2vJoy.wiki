@@ -148,3 +148,42 @@ Table of Transitivity:
 * IF RELEASED GOTO, IF PUSHED GOTO and RETURN_TO time actions, are not concerned by transitivity
 
 You can find this help directly in Ds2vJoy by pressing help below grid entries or in tooltips
+
+______________________________________________________________________________________ Overcontrol
+
+Upper one, Overcontrol:
+
+Like for normal axis, the value of axis movement takes place over last axis values of the same type (for example X, XTR, XINV, XY_C_UR: XY center to UpRight)
+  - but you can use Overcontrol checkbox to fuse values
+    - double, Protect: further axis action which should overpass this one won't be permit (may be used on other Mapping buttons)
+  - if there are merged Mapping axes of type X, Y, Z, RZ in the mapping, the threshold is removed on, respectively, the LX, LY, RX, RY axes of ds
+
+______________________________________________________________________________________ Switch
+
+Downer one, Switch:
+
+simple, On
+  - double, Off
+Switch can be use in conjunction or independently from Toggle
+  - In conjuction it forces the toggle state
+  - Otherwize it acts as a linear commutator
+
+______________________________________________________________________________________ Mouse
+
+The mouse group of checkboxes at the bottom, let you use mouse in conjuction with ACTIVE_MOUSE special action
+- With left stick (left column)
+- With the touchpad (central column)
+- With the right stick (right column)
+  - double, deactivate this mouse
+
+There is different modes for each
+| Value | stick    | touchpad | Description
+|:-----:|:-------- |:-------- |:--------------------------------------------------------------------------------
+| 0     | None     | None     |
+| 1     | Absolute | Absolute | you move at a point which correspond to the coordinates of the stick or touchpad
+| 2     | Mouse    | Mouse    | as a normal mouse with acceleration
+| 3     | Move     | Slow     | the same but adapted for game movements, or precise mouse
+| 4     | Sniper   | Accuracy | extreme precision
+| 5     | Raid     | Grid     | move inside a zone whom coordinates are entered in numbers group at the right
+* Last solo checkbox is for when you have together raid/grid and another mouse mode active, to determine which one is the default one
+* Sniper mouse mode, which require liberty of movement but not erratic while near center, use Sniper Axis, near no threshold and not no threshold, to help stabilizating when little force is exerted or even released
