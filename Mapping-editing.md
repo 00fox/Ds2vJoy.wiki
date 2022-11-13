@@ -187,3 +187,11 @@ There is different modes for each
 | 5     | Raid     | Grid     | move inside a zone whom coordinates are entered in numbers group at the right
 * Last solo checkbox is for when you have together raid/grid and another mouse mode active, to determine which one is the default one
 * Sniper mouse mode, which require liberty of movement but not erratic while near center, use Sniper Axis, near no threshold and not no threshold, to help stabilizating when little force is exerted or even released
+
+______________________________________________________________________________________ Grid
+
+In this numbers group at the right
+- left ones are for first point, central ones for second point,
+  - Or they are for MOVE_TO_XY/MOVE_TO_WH/MOVE_TO_NN, SAVE_AND_MOVE_TO_XY/SAVE_AND_MOVE_TO_WH/SAVE_AND_MOVE_TO_NN special mouse actions (two left/central numbers of the grid)
+- two last ones are for third point,
+  - Or to divide the zone in a grid, then you are always docked to a point of this grid (or whole screen)
