@@ -1,3 +1,5 @@
+![Links](https://github.com/00fox/Ds2vJoy/tree/master/Doc/17_Ds2vJoy_Webbrowser.png)
+
 Web browser use Microsoft Edge WebView2 runtime
 On first activating of web module, program will prompt you to automatically and silently install it
 But you can install it manually by visiting this page: (shortcut can be found in Links tab)
