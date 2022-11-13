@@ -159,7 +159,7 @@ RAW NAMES: ZRZ_L_L_CW, ZRZ_L_L_CN, ZRZ_L_U_CW, ZRZ_L_U_CN, ZRZ_L_R_CW, ZRZ_L_R_C
 - Four sides, eight moves, of the lozange (diamond)
 
 All possible axis movements: (for X,Y,Z,RZ. other axis do only complete revolution)
-![Axis movements](Doc/8_Ds2vJoy_Mapping_Movements.png)
+[[https://github.com/00fox/Ds2vJoy/tree/master/Doc/8_Ds2vJoy_Mapping_Movements.png]]
 
 ______________________________________________________________________________________ After effects
 
