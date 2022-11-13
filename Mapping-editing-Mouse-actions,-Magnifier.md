@@ -1,4 +1,4 @@
-Simple destination choice, you'll find mouse actions
+Simple (destination action choice), you'll find mouse actions
 
 - ACTIVE_MOUSE: use to bring the chosen mouse
   - from the bottom group of checkboxes into the timestamp
