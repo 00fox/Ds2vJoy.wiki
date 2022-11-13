@@ -41,3 +41,114 @@ In terms of time:
 | Double short* | ~first press and second press < long + second press duration > long
 | Medium long   | ~press > twice the time as long
 | Very long     | found in settings
+
+______________________________________________________________________________________ If mouse/Force
+
+Over first source you can find special requirements
+- If mouse, if a mouse is already in use
+  - double, if none mouse is actually in use
+- And Force, to ignore if a button has been disabled by a precedent mapping
+  - double, this will work only if this mapping is already working
+
+______________________________________________________________________________________ Or/Xor
+
+Over two next sources you'll find 'or'
+- double, 'xor' conditions instead of simple combination
+- If only first 'or' is used and first source is killed to launch the mapping (for example, pushed more than a short press),
+  and still pushed, second source is still available. But both will have to be released to be available to trigger the mapping again
+- The mapping is launched over those conditions:
+
+| OrXor1 | OrXor2 |     | Source1 |       | Source2 |       | Source3 |     |
+|:------:|:------:|:---:|:-------:|:-----:|:-------:|:-----:|:-------:|:---:|
+|   0    |   0    |     |   val   |   &   |   val   |   &   |   val   |     |
+|  1/2   |   0    |  (  |   val   | OrXor |   val   |  ) &  |   val   |     |
+|   0    |  1/2   |     |   val   |  & (  |   val   | OrXor |   val   |  )  |
+|  1/2   |  …     |  (  |   val   | OrXor |   val   |   )   |         |  &  |
+|  …     |  1/2   |  (  |   val   |       |         | OrXor |   val   |  )  |
+
+- The source value used to calculate destination value is then:
+
+| OrXor1 | OrXor2 |     Sustain ?    | Source1 |     | Source2 |     | Source3 |     | Source1 |
+|:------:|:------:|:----------------:|:-------:|:---:|:-------:|:---:|:-------:|:---:|:-------:|
+|   0    |   0    |  'No Sustain' ?  |   val   |     |         |     |         |  >  |released1|
+|  1/2   |   0    |      > : 0xFF    |   val   |  >  |   val   |     |         |  >  |released1|
+|   0    |  1/2   |  (see Controls/  |   val   |     |         |     |         |  >  |released1|
+|  1/2   |  1/2   |    Interrupt)    |   val   |  >  |   val   |  >  |   val   |  >  |released1|
+* sustain is released and time stamps is in use (and no 'Interrupt' else mapping is stopped when released)
+
+______________________________________________________________________________________ Not
+
+Over two last sources you'll find not condition,
+- The mapping won't be launched if this button is pressed
+  - double, except if this mapping is already running
+  - see 'Pause' for more informations about not condition
+- Taking into consideration that 'LastResult' is the result of the last or/xor table, the mapping is launched over those conditions:
+
+| Not1 | Not2 | LastResult |       | Source4 |       | Source5 |
+|:----:|:----:|:----------:|:-----:|:-------:|:-----:|:-------:|
+|  0   |  0   |    val     |   &   |   val   |   &   |   val   |
+|  1   |  0   |    val     | & Not |   val   |   &   |   val   |
+|  0   |  1   |    val     |   &   |   val   | & Not |   val   |
+|  1   |  1   |    val     | & Not |   val   | & Not |   val   |
+
+______________________________________________________________________________________ Time stamps
+
+Destinations can be effected with time stamps for tricky actions, macros or combos
+- Enter start (if not as soon as) or/and end (if not when release)
+- If you enter an odd number, 0-9 milliseconds will be added, different each time
+
+______________________________________________________________________________________ OnRelease
+
+- Middle check box, OnRelease, is to begin the action on release
+  - double, only the up press, even if some other timestamps are finished
+- Upper one, NoRelease, is to decide to not do release action while transitivity mode active (see Transitivity) and mode changed
+  - double, one turn of this release action will still be performed then stopped
+- Upper one again, NlRelease (normal release), is to decide not perform NoRelease condition if back to initial mode
+  - double, not perform NoRelease condition while the new mode
+
+______________________________________________________________________________________ Disabling
+
+Under each source and destination, you'll find disabling
+- this button will be disabled for next mappings if this mapping is running (except with Force)
+  - double (only source), if Short (or Double), even when release time, before time to activate spent (or second press)
+  - double (only destination), if time stamp is in use, disabling will be effective until whole mapping is finished instead this destination only
+
+______________________________________________________________________________________ Controls
+
+Under central led, you'll find 4 checkboxes
+- Interrupt: Interrupt macros on release (even if timestamp not finished)
+  - double, No sustain: we use release value of first source instead of 0xFF if timestamp is still in use and we have released sources
+    - second source too if first is not pushed and OrXor1
+    - third source too if first is not pushed, second isn't in used and OrXor1 + OrXor2
+- Pause: pause this mapping while a 'not1' condition
+  - double: pause this mapping while a 'not2' condition
+  - triple: pause this mapping while a 'not' condition
+  - otherwise:
+    - if 'not' is a simple, and 'not' button is pressed, the mapping is interrupted
+     - if 'not' is a double, and 'not' button is pressed, the mapping still continue
+- Transitivity: Brings different behaviors and transition possibilities while mode changed (see table of transitivity below)
+- Toggle: Satisfy mapping condition once to start, once again one to stop
+  - double, destinations states begin activated at program launch
+  - can be used to time based mouse actions too,
+  - and for mouse if ACTIVE_MOUSE special action is used (see below)
+  
+______________________________________________________________________________________ Transitivity
+
+Table of Transitivity:
+| Transitivity  | Result
+|:------------- |:--------------------------------------------------------------------
+| Conduct       | If the source is already pushed when entering the new mode, the mapping is triggered
+| Complete      | You can release and trigger again in new mode if it was already active before changing mode
+| Limited       | Action continue while changing mode, but you can't trigger again if release
+| Retroactive   | Instead of continuation, button is released, but triggered again if still pushed when initial mode is back
+| One time back | The same as Retroactive, but while pushed, you can change mode and get it triggered again only one time
+|               | After, you have to release and trigger it again in its own mode
+* in any case, you cannot launch the mapping of a mode when another mode is active, if it was not activated before this change of mode
+  - except conduct, especially useful to, for example: FULL>Led2 (placed under a tab switched to mode 2) to indicate mode 2 is well activating
+* IF RELEASED GOTO, IF PUSHED GOTO and RETURN_TO time actions, are not concerned by transitivity
+
+![Mapping Help](Doc/7_Ds2vJoy_Mapping_Help.png)
+
+You can find this help directly in Ds2vJoy by pressing help below grid entries or in tooltips
+
+At the left of destinations, you'll find destination actions type choice:
