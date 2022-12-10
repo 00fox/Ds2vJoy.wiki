@@ -1,4 +1,4 @@
-![Output](https://github.com/00fox/Ds2vJoy/tree/master/Doc/15_Ds2vJoy_Output.png)
+![Output](https://github.com/00fox/Ds2vJoy/blob/master/Doc/15_Ds2vJoy_Output.png)
 
 Install, remove and use @nefarius &co ViGEm separately or jointly to vJoy
 - Then you can have a fully remapped DS4 or X360
