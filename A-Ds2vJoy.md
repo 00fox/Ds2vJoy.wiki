@@ -31,8 +31,6 @@ Content:
 - Import/Export, the share your .ds2 templates files easily without altering whole program
 - Multiple efficiency, like docking, insight, transparency, automatic full height, minimize & restore
 
-**Opened Issues, please report bugs, problems**
-
 ## Development environment
 
 - Win11 64bit + Visual Studio 2022 Community
