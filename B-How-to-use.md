@@ -1,10 +1,14 @@
 1. Launch Ds2vJoy.exe, no installation is required
    * an .ini file will be created, to save parameters, with some examples already filled
+
 2. If first time install drivers you need, vJoy, ViGem, Guardian under XOutput & Guardian Tabs
    * real quick, drivers only, you can remove them after use if you wish
+
 3. Connect your DS4/DS5 or any other Joystick, or two via USB or Bluetooth
    * or simply skip to use only keyboard and mouse
+
 4. Choose your sources under Settings Tab
+
 5. Configure as you wish (you have 3 profiles accessible by the system tray)
 
 - It is okay to connect DS4 after starting the game. VJoy and ViGEm are always visible in the game
