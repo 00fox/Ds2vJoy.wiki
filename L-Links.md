@@ -1,4 +1,4 @@
-![Links](https://github.com/00fox/Ds2vJoy/tree/master/Doc/18_Ds2vJoy_Links.png)
+![Links](https://github.com/00fox/Ds2vJoy/blob/master/Doc/18_Ds2vJoy_Links.png)
 
 You'll find source of inspiration for this project
 
