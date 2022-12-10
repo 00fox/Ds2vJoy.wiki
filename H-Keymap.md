@@ -1,4 +1,4 @@
-![Keymap](https://github.com/00fox/Ds2vJoy/tree/master/Doc/12_Ds2vJoy_Keymap.png)
+![Keymap](https://github.com/00fox/Ds2vJoy/blob/master/Doc/12_Ds2vJoy_Keymap.png)
 
 You can send a keydown when the button is pressed and a keyup when it is released
 
@@ -28,7 +28,7 @@ Method:
 | S     | It will use Postmessage to send keys to specified process
 | S+A   | It will activate window of the specified process before (each key if 'Natual typing' is in use)
 
-![Keymap Editing](https://github.com/00fox/Ds2vJoy/tree/master/Doc/13_Ds2vJoy_Keymap_Editing.png)
+![Keymap Editing](https://github.com/00fox/Ds2vJoy/blob/master/Doc/13_Ds2vJoy_Keymap_Editing.png)
 
 You can now enter up to 64 characters per keymap
 
@@ -45,6 +45,6 @@ You can now enter up to 64 characters per keymap
 - KEYEVENTF_SCANCODE: If specified, wScan identifies the key and wVk is ignored.
   * https://docs.microsoft.com/en-us/windows/win32/api/winuser/ns-winuser-keybdinput
 
-![Keymap Window Post](https://github.com/00fox/Ds2vJoy/tree/master/Doc/14_Ds2vJoy_Keymap_Post.png)
+![Keymap Window Post](https://github.com/00fox/Ds2vJoy/blob/master/Doc/14_Ds2vJoy_Keymap_Post.png)
 
 You will find.
