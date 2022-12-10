@@ -1,4 +1,4 @@
-![RapidFire](https://github.com/00fox/Ds2vJoy/tree/master/Doc/10_Ds2vJoy_RapidFire.png)
+![RapidFire](https://github.com/00fox/Ds2vJoy/blob/master/Doc/10_Ds2vJoy_RapidFire.png)
 
 You can set repeated hits with the assigned vJoy button
 
@@ -9,7 +9,7 @@ Sort, order, add, delete, copy or edit (double click or menu)
 - Add, move a sepator, for clarity or organization, at the end or specified location
   - Cant't be edited, and does not interfere with the operation
 
-![RapidFire Editing](https://github.com/00fox/Ds2vJoy/tree/master/Doc/11_Ds2vJoy_RapidFire_Editing.png)
+![RapidFire Editing](https://github.com/00fox/Ds2vJoy/blob/master/Doc/11_Ds2vJoy_RapidFire_Editing.png)
 
 After the first time has passed, release and press repeatedly
 - If you specify the simultaneous press condition, you can also enable repeated hits (of the D-pad keys or □ △ × ○ for example), only when another (L1 or R1 for example) is pressed
