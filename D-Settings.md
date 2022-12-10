@@ -1,4 +1,4 @@
-![Settings](https://github.com/00fox/Ds2vJoy/tree/master/Doc/2_Ds2vJoy_Settings.png)
+![Settings](https://github.com/00fox/Ds2vJoy/blob/master/Doc/2_Ds2vJoy_Settings.png)
 
 - Emergency with escape: if something goes wrong, stay pushed on ESC for more than two seconds, and program will stop to interprete and doing actions as long you push it
 
