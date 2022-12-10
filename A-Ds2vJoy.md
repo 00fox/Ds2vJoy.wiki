@@ -28,6 +28,7 @@ Content:
   - Microsoft Edge WebView2 for internet, local files, with automation, stay overgame
   - Simple notepad, rapid access, autosave
   - They can stay over your desktop or game, borders disappear automatically when mouseout
+- Import/Export, the share your .ds2 templates files easily without altering whole program
 - Multiple efficiency, like docking, insight, transparency, automatic full height, minimize & restore
 
 **Opened Issues, please report bugs, problems**
