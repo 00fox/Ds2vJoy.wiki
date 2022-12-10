@@ -1,4 +1,4 @@
-![Mapping Editing](https://github.com/00fox/Ds2vJoy/tree/master/Doc/6_Ds2vJoy_Mapping_Editing.png)
+![Mapping Editing](https://github.com/00fox/Ds2vJoy/blob/master/Doc/6_Ds2vJoy_Mapping_Editing.png)
 
 - First row is source
   - First source is the one used to calculate destination value, except if or/xor is in use (see below), then it adapt
